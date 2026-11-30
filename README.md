@@ -1,8 +1,3 @@
-<!--
-  Profile README for github.com/FRAGG33R
-  Before you publish, replace every link that starts with TODO_ (search the file for "TODO_").
-  All images live in ./assets and are animated SVGs (no third-party widgets, so nothing can break).
--->
 
 <a href="mailto:aissambarchil70@gmail.com">
   <picture>
@@ -13,9 +8,9 @@
 </a>
 
 <p align="center">
-  <a href="TODO_PORTFOLIO_URL"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="TODO_LINKEDIN_URL"><b>LinkedIn</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="TODO_DRIBBBLE_URL"><b>Dribbble</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.aissam.xyz/"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aissam-barchil-846408211/"><b>LinkedIn</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://dribbble.com/abarchil"><b>Dribbble</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://x.com/FR4_GG3R"><b>X</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:aissambarchil70@gmail.com"><b>Email</b></a>
 </p>
@@ -29,9 +24,9 @@ Since 2023 I've shipped front-ends for AI, energy, and Web3 teams. Today I also 
 ### Now
 
 - **Training AI models** on real front-end and software-engineering work at Outlier and Mercor.
-- **Building [Seenize](TODO_SEENIZE_URL)**, a SaaS that makes product images easy to find for search engines and AI shopping agents.
+- **Building [Seenize](https://seenize-pi.vercel.app/)**, a SaaS that makes product images easy to find for search engines and AI shopping agents.
 - **Designing Form**, a privacy-first app that turns your sitting posture into live generative art.
-- **Writing in public** about interface engineering on [LinkedIn](TODO_LINKEDIN_URL).
+- **Writing in public** about interface engineering on [LinkedIn](https://www.linkedin.com/in/aissam-barchil-846408211/).
 
 <br>
 
@@ -40,38 +35,38 @@ Since 2023 I've shipped front-ends for AI, energy, and Web3 teams. Today I also 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="TODO_RELATIVITY_DEMO_URL"><img src="./assets/cover-relativity.svg" alt="The Relative Impossible: an interactive 3D web experience about frames of reference" width="100%"></a>
+      <a href="https://relativity-tan.vercel.app/"><img src="./assets/cover-relativity.svg" alt="The Relative Impossible: an interactive 3D web experience about frames of reference" width="100%"></a>
       <h3>The Relative Impossible</h3>
       <p>A single-page, narrative 3D experience about one idea: what is real depends on where you stand. Told as one continuous story in the browser.</p>
       <p><sub><b>PROVES</b>&nbsp; narrative 3D storytelling · scene composition · performance in the browser</sub><br>
       <sub><b>STACK</b>&nbsp; Next.js · React Three Fiber · Three.js · TypeScript</sub></p>
-      <p><a href="TODO_RELATIVITY_DEMO_URL">Live demo →</a>&nbsp;&nbsp;<a href="TODO_RELATIVITY_REPO_URL">Code →</a></p>
+      <p><a href="https://relativity-tan.vercel.app/">Live demo →</a>&nbsp;&nbsp;<a href="https://github.com/FRAGG33R/Relativity">Code →</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="TODO_SEENIZE_URL"><img src="./assets/cover-seenize.svg" alt="Seenize: an image SEO and AI-visibility SaaS that scans product images and writes their metadata" width="100%"></a>
+      <a href="https://seenize-pi.vercel.app/"><img src="./assets/cover-seenize.svg" alt="Seenize: an image SEO and AI-visibility SaaS that scans product images and writes their metadata" width="100%"></a>
       <h3>Seenize</h3>
       <p>Solo SaaS for e-commerce sellers. It writes the alt text, titles, EXIF, and schema data that make product images visible to Google and to AI shopping agents.</p>
       <p><sub><b>PROVES</b>&nbsp; product thinking · server-side ExifTool pipeline · 95/100 on an external image-SEO audit</sub><br>
       <sub><b>STACK</b>&nbsp; Next.js API routes · TypeScript · Node.js · ExifTool</sub></p>
-      <p><a href="TODO_SEENIZE_URL">Visit →</a></p>
+      <p><a href="https://seenize-pi.vercel.app/">Visit →</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="TODO_SUBSTRATE_CASE_STUDY_URL"><img src="./assets/cover-substrate.svg" alt="Substrate: an agent-ready design system where an AI agent checks semantics and accessibility while you design" width="100%"></a>
+      <a href="https://www.figma.com/design/IMNsgXhenF9qynOCep8hPn/Substrate?node-id=4001-2&p=f&t=aWpeGNUMMHCtKsjv-0"><img src="./assets/cover-substrate.svg" alt="Substrate: an agent-ready design system where an AI agent checks semantics and accessibility while you design" width="100%"></a>
       <h3>Substrate</h3>
       <p>An agent-ready design system workspace. You design components, and an AI agent checks their semantic structure and accessibility in real time. Four screens: Canvas, Tokens, Rules, Build.</p>
       <p><sub><b>PROVES</b>&nbsp; design systems · accessibility thinking · AI-native UX</sub><br>
       <sub><b>TOOLS</b>&nbsp; Figma · Google Stitch · design tokens</sub></p>
-      <p><a href="TODO_SUBSTRATE_CASE_STUDY_URL">Case study →</a></p>
+      <p><a href="https://www.figma.com/design/IMNsgXhenF9qynOCep8hPn/Substrate?node-id=4001-2&p=f&t=aWpeGNUMMHCtKsjv-0">Case study →</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="TODO_FORM_CASE_STUDY_URL"><img src="./assets/cover-form.svg" alt="Form: a privacy-first app that turns your seated posture into real-time generative art" width="100%"></a>
+      <a href="FORM_CASE_STUDY_URL"><img src="./assets/cover-form.svg" alt="Form: a privacy-first app that turns your seated posture into real-time generative art" width="100%"></a>
       <h3>Form</h3>
       <p>Ambient ergonomics. Your webcam tracks your posture on-device, and the app turns it into real-time generative art: a glowing, living spine that reacts to how you sit.</p>
       <p><sub><b>PROVES</b>&nbsp; visual direction · privacy-first product design · AI + generative UI</sub><br>
       <sub><b>TOOLS</b>&nbsp; Figma · Google Stitch</sub></p>
-      <p><a href="TODO_FORM_CASE_STUDY_URL">Case study →</a></p>
+      <p><a href="FORM_CASE_STUDY_URL">Case study →</a></p>
     </td>
   </tr>
 </table>
